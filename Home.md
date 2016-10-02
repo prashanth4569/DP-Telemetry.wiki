@@ -2,7 +2,7 @@
 ## Registration API (/app/v1/user/registration)
 
 ###ATC #1: Verifying Registration Without passing loginName and password parameters (201)
-_Objective_: Checking whether registration is successful without passing “loginName” and password parameters in body.
+__Objective__: Checking whether registration is successful without passing “loginName” and password parameters in body.
 Description: By passing all possible parameters like “clientId”, “groupId”, “customerName”, “clientName” except “loginName” and “password” ,checking whether registration will be successful or not by verifying the response code. If registration is successful it should return the access and refresh tokens with response code 201.
 
 ATC #2: Verifying Registration by passing loginName and password parameters (201)  
