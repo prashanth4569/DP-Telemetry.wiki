@@ -5,7 +5,7 @@
 __Objective__: Checking whether registration is successful without passing “loginName” and password parameters in body.
 Description: By passing all possible parameters like “clientId”, “groupId”, “customerName”, “clientName” except “loginName” and “password” ,checking whether registration will be successful or not by verifying the response code. If registration is successful it should return the access and refresh tokens with response code 201.
 
-ATC #2: Verifying Registration by passing loginName and password parameters (201)  
+__ATC #2: Verifying Registration by passing loginName and password parameters (201)__  
 Objective: Checking whether registration is successful by passing “loginName” and password parameters in body.
 Description: By passing all possible parameters like “clientId”, “groupId”, “customerName”, “clientName”  , “loginName” and “password” ,checking whether registration will be successful or not by verifying the response code. If registration is successful it should return the access and refresh tokens with response code 201.
 
