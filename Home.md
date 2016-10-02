@@ -1,4 +1,4 @@
-Registration API (/caftelemetry/api/v1/register/)
+# Registration API (/caftelemetry/api/v1/register/)
 
 ATC #1: Verifying Registration Without passing loginName and password parameters (201)
 Objective: Checking whether registration is successful without passing “loginName” and password parameters in body.
