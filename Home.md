@@ -1,4 +1,4 @@
-                                    # STP for CAF Telemetry API
+#STP for CAF Telemetry API
 ## Registration API (/caftelemetry/api/v1/register/)
 
 ATC #1: Verifying Registration Without passing loginName and password parameters (201)
