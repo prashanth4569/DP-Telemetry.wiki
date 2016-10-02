@@ -1,5 +1,5 @@
 #STP for CAF Telemetry API
-## Registration API (/caftelemetry/api/v1/register/)
+## Registration API (/app/v1/user/registration)
 
 ATC #1: Verifying Registration Without passing loginName and password parameters (201)
 Objective: Checking whether registration is successful without passing “loginName” and password parameters in body.
